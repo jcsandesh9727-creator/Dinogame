@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Dino Runner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <!doctype html>
+        <html lang="en">
+        <head>
+            <meta charset="utf-8" />
+            <meta name="viewport" content="width=device-width,initial-scale=1" />
+            <title>Dino Runner</title>
+            <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <div class="app">
+                <header class="top">
+                    <h1>DINO RUNNER</h1>
+                    <div class="hud">
+                        <div>Score: <span id="score" class="value">0</span></div>
+                        <div>Best: <span id="best" class="value">0</span></div>
+                        <div>Level: <span id="level" class="value">1</span></div>
+                    </div>
+                </header>
+
+                <main class="game-area">
+                    <canvas id="canvas" width="900" height="300"></canvas>
+                    <div class="controls">
+                        <button id="pauseBtn" class="btn">PAUSE</button>
+                        <button id="restartBtn" class="btn">RESTART</button>
+                        <div class="hint">Jump: Space / ↑ &nbsp; Pause: P</div>
+                    </div>
+                </main>
+
+                <div id="overlay" class="overlay hidden">
+                    <div class="panel">
+                        <h2>PAUSED</h2>
+                        <button id="resumeBtn" class="btn">RESUME</button>
+                    </div>
+                </div>
+
+                <div id="gameOver" class="overlay hidden">
+                    <div class="panel">
+                        <h2>GAME OVER</h2>
+                        <p>Your Score: <strong id="finalScore">0</strong></p>
+                        <p>Best: <strong id="finalBest">0</strong></p>
+                        <div class="panel-actions">
+                            <button id="playAgain" class="btn">PLAY AGAIN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <script src="style.js" defer></script>
+        </body>
+        </html>
